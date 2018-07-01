@@ -7,22 +7,15 @@
 * [Release Notes](https://github.com/khusika/projectk_kernel_xiaomi_msm8953/releases)
 * [AnyKernel2](https://github.com/khusika/AnyKernel2/)
 
-## How To Build ##
--------------------------------
-
-    $ git clone https://github.com/khusika/projectk_kernel_xiaomi_msm8953 -b projectk
-    $ cd ~/projectk_kernel_xiaomi_msm8953
-    $ export CROSS_COMPILE=YOUR TOOLCHAIN(GCC/LINARO) && export ARCH=arm64 && make (SupportedDevice)_defconfig && make -j(# of cores)
-
 ## Supported Devices ##
 -------------------------------
 
 | DEVICE                         |      CONFIGS      |  DOWNLOAD LINK  |
 | :----------------------------- | :---------------- | :-------------- |
 | Mi A1 (Tissot)                 | tissot_defconfig  | [XDA-DEVELOPERS](https://forum.xda-developers.com/mi-a1/development/kernel-projectk-t3771691)  |
-| Redmi 5 Plus (Vince)           | mido_defconfig    | COMINGSOON      |
-| Redmi Note 4X (Mido)           | COMINGSOON        | COMINGSOON      |
+| Redmi Note 4X (Mido)           | mido_defconfig    | COMINGSOON      |
 | Redmi 4 Prime (Markw)          | COMINGSOON        | COMINGSOON      |
+| Redmi 5 Plus (Vince)           | COMINGSOON        | COMINGSOON      |
 
 ## Features ##
 -------------------------------

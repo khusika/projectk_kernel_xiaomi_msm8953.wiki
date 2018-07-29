@@ -21,9 +21,9 @@
 -------------------------------
 
 * Treble/Non-Treble Support
-* Linux version 3.18.116
-* CAF Tag LA.UM.6.6.r1-09200-89xx.0
-* Build with CLANG 7.0.337657 optimized for arm64 compiled with [build-tools-clang](https://github.com/khusika/build-tools-clang)
+* Linux version 3.18.117
+* CAF Tag LA.UM.6.6.r1-09400-89xx.0
+* Build with CLANG 7.0.338213 optimized for arm64 compiled with [build-tools-clang](https://github.com/khusika/build-tools-clang)
 * Only for Custom ROM 8.1.0
 * CPU Governors: elementalx, relaxed, chill, electron, impulse, zzmoove, alucard, darkness, nightmare, yankactive, intelliactive, blu_active, _**interactive**_, conservative, ondemand, powersave, performance, userspace
 * I/O Schedulers: noop, deadline, row, _**cfq**_, zen, fiops, sio, maple, bfq

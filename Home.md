@@ -21,9 +21,9 @@
 -------------------------------
 
 * Treble/Non-Treble Support
-* Linux version 3.18.117
-* CAF Tag LA.UM.6.6.r1-09400-89xx.0
-* Build with CLANG 7.0.338213 optimized for arm64 compiled with [build-tools-clang](https://github.com/khusika/build-tools-clang)
+* Linux version 3.18.118
+* CAF Tag LA.UM.6.6.r1-09500-89xx.0
+* Build with CLANG 8.0.339147 optimized for arm64 compiled with [build-tools-clang](https://github.com/khusika/build-tools-clang)
 * Only for Custom ROM 8.1.0
 * CPU Governors: elementalx, relaxed, chill, electron, impulse, zzmoove, alucard, darkness, nightmare, yankactive, intelliactive, blu_active, _**interactive**_, conservative, ondemand, powersave, performance, userspace
 * I/O Schedulers: noop, deadline, row, _**cfq**_, zen, fiops, sio, maple, bfq
@@ -42,9 +42,6 @@
 * Improved zRAM with lz4 compression
 * Tweaked Westwood TCP Congestion set as default
 * CPU Boost
-* Qnovo charging driver for maintaining temperature
-* USB Fastcharge 2000mA
-* Intellithermal v3.1 Driver
 * Support PowerSuspend
 * Adreno idler
 * Spectrum Kernel Manager

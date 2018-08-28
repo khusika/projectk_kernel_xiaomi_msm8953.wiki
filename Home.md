@@ -20,11 +20,12 @@
 ## Features ##
 -------------------------------
 
-* Treble/Non-Treble Support
-* Linux version 3.18.118
-* CAF Tag LA.UM.6.6.r1-09500-89xx.0
-* Build with CLANG 8.0.339147 optimized for arm64 compiled with [build-tools-clang](https://github.com/khusika/build-tools-clang)
 * Only for Custom ROM 8.1.0
+* Treble/Non-Treble Support
+* Linux version 3.18.120
+* CAF Tag LA.UM.6.6.r1-09600-89xx.0
+* Build with CLANG 8.0.340596 optimized for arm64 compiled with [build-tools-clang](https://github.com/khusika/build-tools-clang)
+*  [Kernel Hardening from Copperhead OS](https://copperhead.co/android/docs/technical_overview#kernel-hardening)
 * CPU Governors: elementalx, relaxed, chill, electron, impulse, zzmoove, alucard, darkness, nightmare, yankactive, intelliactive, blu_active, _**interactive**_, conservative, ondemand, powersave, performance, userspace
 * I/O Schedulers: noop, deadline, row, _**cfq**_, zen, fiops, sio, maple, bfq
 * Live Display Driver
